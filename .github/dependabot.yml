@@ -1,6 +1,8 @@
 version: 2
 updates:
   - package-ecosystem: "docker"
+    assignees:
+      - "liamniou"
     directory: "/radarr-ru"
     schedule:
       interval: "weekly"
@@ -11,6 +13,8 @@ updates:
       - "dependencies"
       - "docker"
   - package-ecosystem: "docker"
+    assignees:
+      - "liamniou"
     directory: "/sonarr-ru"
     schedule:
       interval: "weekly"
@@ -21,6 +25,8 @@ updates:
       - "dependencies"
       - "docker"
   - package-ecosystem: "github-actions"
+    assignees:
+      - "liamniou"
     directory: "/"
     schedule:
       interval: "monthly"
